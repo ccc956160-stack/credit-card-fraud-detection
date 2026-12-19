@@ -1,0 +1,8 @@
+dataset/*.csv
+!dataset/.gitkeep
+models/*.pkl
+!models/fraud_model.pkl
+!models/metrics.json
+__pycache__/
+.ipynb_checkpoints/
+.venv/
